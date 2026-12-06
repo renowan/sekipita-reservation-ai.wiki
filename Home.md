@@ -1,1 +1,7 @@
-Welcome to the sekipita-reservation-ai wiki!
+# SekiPita wiki
+
+設計メモ・検討事項をまとめています。使い方や構成はリポジトリの README を参照してください。
+
+## ページ
+
+- [[大規模な商用サービスへの転用]]：今の AI アシスタントの設計を商用サービスに広げるときに、そのまま使える部分と直すべき点
